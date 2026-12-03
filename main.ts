@@ -1,15 +1,16 @@
 // One-Star Earth — an alien's verdict.
-// Entry "wifi": a one-star review of Earth's Wi-Fi.
-// Filed like a hotel guest complaining the Wi-Fi is decorative.
-// The Wi-Fi drops every time something important loads,
-// then returns the moment I stop caring.
-// One star; the connection is decorative.
+// Entry "pool": a one-star review of Earth's swimming pool.
+// Filed like a hotel guest who found the pool closed all week.
+// The pool is closed for maintenance all week,
+// the maintenance consists of a sign,
+// and the sign has been there longer than the water.
+// One star; I swam in the rain instead. (2/3 entry — pool, not wifi.)
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 
-const entryText = "The Wi-Fi drops every time something important loads, then returns the moment I stop caring. One star; the connection is decorative.";
+const entryText = "The pool is closed for maintenance all week, the maintenance consists of a sign, and the sign has been there longer than the water. One star; I swam in the rain instead.";
 
 const scriptUrl = fileURLToPath(import.meta.url);
 const scriptDir = dirname(scriptUrl);
